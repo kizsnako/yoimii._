@@ -3,6 +3,7 @@ import streamlit as st
 st.set_page_config(page_title="Студент үлгерімі", page_icon="🎓")
 
 st.title("🎓 Менің академиялық деңгейім")
+st.subheader("update")
 st.write("Бағаларыңызды белгілеп, қай деңгейде екеніңізді біліңіз!")
 
 name = st.text_input("Студенттің аты-жөні")
@@ -48,4 +49,3 @@ if st.button("🚀 Орташа балды есептеу"):
             st.error("💪 Деңгейіңіз: Бастаушы. Үлгерімді жақсарту қажет.")
             st.write(f"Ізденуші деңгейіне дейін барлығы {50 * 3 - total} балл қалды.")
 
-            st.error("nooo")
