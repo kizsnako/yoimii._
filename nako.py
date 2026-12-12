@@ -4,6 +4,7 @@ st.set_page_config(page_title="Студент үлгерімі", page_icon="🎓
 
 st.title("🎓 Менің академиялық деңгейім")
 st.subheader("update")
+st.subheader("update2")
 st.write("Бағаларыңызды белгілеп, қай деңгейде екеніңізді біліңіз!")
 
 name = st.text_input("Студенттің аты-жөні")
